@@ -1,0 +1,33 @@
+# Technical Progress Log — Mach-Zehnder Interferometer (MZI) Simulation
+
+**Date:** September 2026
+**Related module:** Photonic Binary
+
+## Milestone Objective
+Validate, through simulation, the behavior of a Mach-Zehnder Interferometer (MZI) as a foundational component for encoding and processing optical information — the first step toward an MZI mesh capable of optical computing operations (matrix multiplication with light).
+
+## Tools Used
+- Python (Google Colab)
+- `simphony` — integrated photonic circuit simulation library
+- `sax` — circuit simulation engine (JAX-based)
+
+## Simulated Architecture
+The circuit consists of:
+- 2 grating couplers — light input and output to the chip
+- 1 Y-branch splitter — splits light into two paths
+- 2 waveguides of different lengths (150 µm and 50 µm) — generate the phase difference between paths
+- 1 Y-branch combiner — recombines both paths, producing interference
+
+## Result
+The circuit's transmission was simulated across a wavelength sweep (1.5–1.6 µm), producing an interference pattern (transmission peaks and dips) consistent with expected MZI behavior: the length difference between the two arms generates a wavelength-dependent phase shift, which translates into variable output transmission.
+
+## Relevance to Photonic Binary
+This behavior — where the output state depends directly on the accumulated phase in each optical path — is the physical foundation for encoding binary information in optical states (phase/polarization) instead of voltage levels. The MZI is, in essence, the fundamental "logic gate" of this line of work.
+
+## Next Steps
+- Scale from a single MZI to a 2x2 mesh (basis for optical matrix multiplication)
+- Connect mesh results to the Photonic Binary encoding scheme
+- Compare results against published literature (optical neural networks, MIT)
+
+## Notes
+This document is part of the project's progress record and complements existing technical documentation.
