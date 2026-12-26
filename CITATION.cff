@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the repository version you accessed."
+title: "8 × 32 Gb/s WDM Link Using Silicon Microring Modulators"
+authors:
+  - family-names: "[Your family name]"
+    given-names: "[Your given name]"
+version: 0.1.0
+date-released: 2026-12-25
